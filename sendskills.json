@@ -1,0 +1,40 @@
+
+[
+  {
+    "jobTitle": "Backend Developer",
+    "skills": [
+      "Programming Fundamentals",
+      "Node.js Basics",
+      "Databases 101",
+      "API Development",
+      "Authentication",
+      "SQL Databases",
+      "Microservices",
+      "Caching",
+      "Development & DevOps"
+    ]
+  },
+  {
+    "jobTitle": "Full Stack Developer",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript Basics",
+      "Git & Version Control",
+      "Advanced JavaScript",
+      "React",
+      "Responsive Design",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Authentication",
+      "SQL Databases",
+      "MongoDB",
+      "ORMs & ODMs",
+      "Docker",
+      "CI/CD Pipelines",
+      "Cloud Development"
+    ]
+  }
+]

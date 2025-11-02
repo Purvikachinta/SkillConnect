@@ -1,0 +1,1526 @@
+
+[
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is JavaScript primarily used for?",
+    "options": [
+      "Styling web pages",
+      "Structuring web content",
+      "Adding interactivity to web pages",
+      "Managing databases"
+    ],
+    "answer": "Adding interactivity to web pages"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which HTML tag is used to include JavaScript code?",
+    "options": [
+      "<script>",
+      "<js>",
+      "<javascript>",
+      "<code>"
+    ],
+    "answer": "<script>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which keyword is used to declare a variable in JavaScript?",
+    "options": [
+      "var",
+      "int",
+      "let",
+      "Both var and let"
+    ],
+    "answer": "Both var and let"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "How do you write a comment in JavaScript?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "** This is a comment **"
+    ],
+    "answer": "// This is a comment"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which symbol is used for single-line comments in JavaScript?",
+    "options": [
+      "/*",
+      "//",
+      "#",
+      "<!--"
+    ],
+    "answer": "//"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which operator is used to compare both value and type in JavaScript?",
+    "options": [
+      "==",
+      "=",
+      "===",
+      "!="
+    ],
+    "answer": "==="
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What will be the output of: console.log(typeof null)?",
+    "options": [
+      "'null'",
+      "'object'",
+      "'undefined'",
+      "'number'"
+    ],
+    "answer": "'object'"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which method is used to convert a string to an integer in JavaScript?",
+    "options": [
+      "toString()",
+      "parseInt()",
+      "Number()",
+      "stringify()"
+    ],
+    "answer": "parseInt()"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "How do you create a function in JavaScript?",
+    "options": [
+      "function = myFunction()",
+      "function myFunction()",
+      "create myFunction()",
+      "def myFunction()"
+    ],
+    "answer": "function myFunction()"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the correct way to write an array in JavaScript?",
+    "options": [
+      "var colors = (1:'red', 2:'green', 3:'blue')",
+      "var colors = ['red', 'green', 'blue']",
+      "var colors = 'red', 'green', 'blue'",
+      "var colors = {'red', 'green', 'blue'}"
+    ],
+    "answer": "var colors = ['red', 'green', 'blue']"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is a closure in JavaScript?",
+    "options": [
+      "A block of code that runs once",
+      "A combination of a function and its lexical environment",
+      "A variable that stores multiple values",
+      "A built-in JavaScript class"
+    ],
+    "answer": "A combination of a function and its lexical environment"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following is NOT a JavaScript data type?",
+    "options": [
+      "String",
+      "Number",
+      "Boolean",
+      "Character"
+    ],
+    "answer": "Character"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the purpose of the 'this' keyword in JavaScript?",
+    "options": [
+      "Refers to the global object always",
+      "Refers to the current object in which it is used",
+      "Creates a new object",
+      "Refers to the parent function"
+    ],
+    "answer": "Refers to the current object in which it is used"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which statement about 'let' and 'var' is true?",
+    "options": [
+      "'let' is function-scoped while 'var' is block-scoped",
+      "'let' is block-scoped while 'var' is function-scoped",
+      "Both are globally scoped",
+      "They behave the same way"
+    ],
+    "answer": "'let' is block-scoped while 'var' is function-scoped"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "JavaScript Basics",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What will be the output of: console.log(0.1 + 0.2 === 0.3)?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "NaN"
+    ],
+    "answer": "false"
+  }
+  ,
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What does CSS stand for?",
+    "options": [
+      "Creative Style Sheets",
+      "Colorful Style Sheets",
+      "Cascading Style Sheets",
+      "Computer Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which HTML tag is used to link an external CSS file?",
+    "options": [
+      "<style>",
+      "<css>",
+      "<link>",
+      "<script>"
+    ],
+    "answer": "<link>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which property is used to change the text color of an element?",
+    "options": [
+      "font-color",
+      "text-color",
+      "color",
+      "font-style"
+    ],
+    "answer": "color"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which symbol is used to select an ID in CSS?",
+    "options": [
+      ".",
+      "#",
+      "*",
+      "$"
+    ],
+    "answer": "#"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "How do you make text bold in CSS?",
+    "options": [
+      "font-weight: bold;",
+      "text-style: bold;",
+      "font: bold;",
+      "style: bold;"
+    ],
+    "answer": "font-weight: bold;"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which property is used to change the background color?",
+    "options": [
+      "bgcolor",
+      "background",
+      "background-color",
+      "color-background"
+    ],
+    "answer": "background-color"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the default value of the position property in CSS?",
+    "options": [
+      "absolute",
+      "relative",
+      "static",
+      "fixed"
+    ],
+    "answer": "static"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which CSS property controls the size of text?",
+    "options": [
+      "font-style",
+      "font-size",
+      "text-size",
+      "text-style"
+    ],
+    "answer": "font-size"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which property is used to add space inside an element’s border?",
+    "options": [
+      "margin",
+      "padding",
+      "border",
+      "spacing"
+    ],
+    "answer": "padding"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What does the 'z-index' property control?",
+    "options": [
+      "The transparency of an element",
+      "The stacking order of elements",
+      "The zoom level of an element",
+      "The alignment of an element"
+    ],
+    "answer": "The stacking order of elements"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following is a valid CSS pseudo-class?",
+    "options": [
+      ":hover",
+      "::after",
+      ":text",
+      "::link"
+    ],
+    "answer": ":hover"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which property is used to make a flex container?",
+    "options": [
+      "display: grid;",
+      "display: block;",
+      "display: flex;",
+      "display: inline-flex;"
+    ],
+    "answer": "display: flex;"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the difference between 'relative' and 'absolute' positioning?",
+    "options": [
+      "Relative positions an element based on the parent; absolute is based on the document.",
+      "Absolute positions an element based on the nearest positioned ancestor; relative is based on its normal position.",
+      "Both behave the same.",
+      "Relative is used for fixed layout only."
+    ],
+    "answer": "Absolute positions an element based on the nearest positioned ancestor; relative is based on its normal position."
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the correct syntax for a CSS variable?",
+    "options": [
+      "--main-color: blue;",
+      "$main-color: blue;",
+      "@main-color: blue;",
+      "var(main-color): blue;"
+    ],
+    "answer": "--main-color: blue;"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which CSS layout module allows you to create responsive grid-based layouts easily?",
+    "options": [
+      "Flexbox",
+      "Grid",
+      "Float",
+      "Box Model"
+    ],
+    "answer": "Grid"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "CSS",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which function is used to apply a linear gradient background in CSS?",
+    "options": [
+      "gradient()",
+      "linear()",
+      "linear-gradient()",
+      "bg-gradient()"
+    ],
+    "answer": "linear-gradient()"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Hyperlink and Text Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "HyperText Markup Language"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which tag is used to create a hyperlink?",
+    "options": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which tag is used to display an image?",
+    "options": [
+      "<image>",
+      "<img>",
+      "<src>",
+      "<picture>"
+    ],
+    "answer": "<img>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which tag defines a paragraph?",
+    "options": [
+      "<para>",
+      "<p>",
+      "<text>",
+      "<paragraph>"
+    ],
+    "answer": "<p>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "How do you write a comment in HTML?",
+    "options": [
+      "// This is a comment",
+      "/* This is a comment */",
+      "<!-- This is a comment -->",
+      "# This is a comment"
+    ],
+    "answer": "<!-- This is a comment -->"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is the correct HTML element for the largest heading?",
+    "options": [
+      "<heading>",
+      "<h6>",
+      "<h1>",
+      "<head>"
+    ],
+    "answer": "<h1>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the purpose of the alt attribute on an <img> tag?",
+    "options": [
+      "Specify image alignment",
+      "Provide alternative text for accessibility and when image fails to load",
+      "Set image size",
+      "Link the image to another page"
+    ],
+    "answer": "Provide alternative text for accessibility and when image fails to load"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which attribute specifies the URL of a link?",
+    "options": [
+      "src",
+      "href",
+      "link",
+      "url"
+    ],
+    "answer": "href"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which tag is used to create an ordered list?",
+    "options": [
+      "<ul>",
+      "<ol>",
+      "<li>",
+      "<list>"
+    ],
+    "answer": "<ol>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which attribute is used to uniquely identify an element?",
+    "options": [
+      "class",
+      "id",
+      "name",
+      "data-*"
+    ],
+    "answer": "id"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which element is used to define the document's metadata, such as character set and viewport?",
+    "options": [
+      "<meta>",
+      "<data>",
+      "<info>",
+      "<head-meta>"
+    ],
+    "answer": "<meta>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which HTML5 semantic element is typically used for navigation links?",
+    "options": [
+      "<section>",
+      "<nav>",
+      "<aside>",
+      "<footer>"
+    ],
+    "answer": "<nav>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the difference between <div> and <section>?",
+    "options": [
+      "<div> is semantic, <section> is not",
+      "<section> is semantic (represents a standalone section), <div> is a generic container with no semantic meaning",
+      "They are identical in meaning",
+      "<div> is only for inline content"
+    ],
+    "answer": "<section> is semantic (represents a standalone section), <div> is a generic container with no semantic meaning"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which input type provides a date picker in supported browsers?",
+    "options": [
+      "text",
+      "datetime",
+      "date",
+      "calendar"
+    ],
+    "answer": "date"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which attribute is important for accessibility to describe the role or label of a control for assistive technologies?",
+    "options": [
+      "data-role",
+      "aria-label",
+      "role",
+      "title"
+    ],
+    "answer": "aria-label"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of these tags is self-closing (void element) in HTML5?",
+    "options": [
+      "<div>",
+      "<p>",
+      "<br>",
+      "<section>"
+    ],
+    "answer": "<br>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "HTML",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the purpose of the <!DOCTYPE html> declaration?",
+    "options": [
+      "Link to external stylesheets",
+      "Declare the HTML version and ensure standards mode rendering",
+      "Add a comment to the document",
+      "Define document metadata"
+    ],
+    "answer": "Declare the HTML version and ensure standards mode rendering"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What will the following code log?\n\nconsole.log(0.1 + 0.2 === 0.3);",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Throws an error"
+    ],
+    "answer": "false"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is a closure in JavaScript?",
+    "options": [
+      "A function that executes immediately",
+      "A function that remembers its lexical scope even when executed outside its scope",
+      "An arrow function",
+      "A function without parameters"
+    ],
+    "answer": "A function that remembers its lexical scope even when executed outside its scope"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following correctly describes the 'this' keyword in arrow functions?",
+    "options": [
+      "'this' refers to the global object",
+      "'this' is dynamically bound",
+      "'this' is lexically bound to its surrounding scope",
+      "'this' always refers to the function itself"
+    ],
+    "answer": "'this' is lexically bound to its surrounding scope"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the output of:\n\nconsole.log(typeof NaN);",
+    "options": [
+      "'NaN'",
+      "'undefined'",
+      "'number'",
+      "'object'"
+    ],
+    "answer": "'number'"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which statement is true about Promises?",
+    "options": [
+      "Promises block the main thread until resolved",
+      "Promises are used for synchronous operations",
+      "A Promise can be in one of three states: pending, fulfilled, or rejected",
+      "Promises can only handle one callback"
+    ],
+    "answer": "A Promise can be in one of three states: pending, fulfilled, or rejected"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What will be logged?\n\nconsole.log([] + []);\nconsole.log([] + {});\nconsole.log({} + []);",
+    "options": [
+      "'', '[object Object]', '[object Object]'",
+      "'undefined', 'NaN', 'NaN'",
+      "'[object Object]', '', 'undefined'",
+      "'', 'undefined', 'undefined'"
+    ],
+    "answer": "'', '[object Object]', '[object Object]'"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the purpose of the 'async' keyword before a function?",
+    "options": [
+      "It makes the function run in parallel threads",
+      "It allows the use of 'await' inside the function and makes it return a Promise",
+      "It makes the function synchronous",
+      "It prevents the function from returning any value"
+    ],
+    "answer": "It allows the use of 'await' inside the function and makes it return a Promise"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What does the following expression return?\n\n[...'hello']",
+    "options": [
+      "['hello']",
+      "['h', 'e', 'l', 'l', 'o']",
+      "['h', 'ello']",
+      "Error"
+    ],
+    "answer": "['h', 'e', 'l', 'l', 'o']"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What will be the output of this code?\n\nconsole.log(typeof null);",
+    "options": [
+      "'object'",
+      "'null'",
+      "'undefined'",
+      "'number'"
+    ],
+    "answer": "'object'"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Advanced JavaScript",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following methods can be used to deep clone an object in JavaScript?",
+    "options": [
+      "Object.assign({}, obj)",
+      "JSON.parse(JSON.stringify(obj))",
+      "obj.slice()",
+      "Object.create(obj)"
+    ],
+    "answer": "JSON.parse(JSON.stringify(obj))"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is React primarily used for?",
+    "options": [
+      "Building server-side applications",
+      "Designing databases",
+      "Building user interfaces",
+      "Managing cloud infrastructure"
+    ],
+    "answer": "Building user interfaces"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What does JSX stand for in React?",
+    "options": [
+      "JavaScript XML",
+      "JSON XML Syntax",
+      "Java Syntax Extension",
+      "JavaScript XHR"
+    ],
+    "answer": "JavaScript XML"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which of the following is used to pass data from a parent component to a child component?",
+    "options": [
+      "state",
+      "props",
+      "context",
+      "hooks"
+    ],
+    "answer": "props"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the purpose of the useState hook in React?",
+    "options": [
+      "To handle side effects",
+      "To create and manage component state",
+      "To access the DOM directly",
+      "To manage global state"
+    ],
+    "answer": "To create and manage component state"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What will happen if you update the state directly instead of using setState or set function in useState?",
+    "options": [
+      "The component will re-render immediately",
+      "Nothing will happen",
+      "The state will change but the component won’t re-render",
+      "It will throw an error"
+    ],
+    "answer": "The state will change but the component won’t re-render"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which hook is used to perform side effects such as fetching data or manually updating the DOM?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useRef",
+      "useCallback"
+    ],
+    "answer": "useEffect"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the Virtual DOM in React?",
+    "options": [
+      "A direct copy of the real DOM in memory",
+      "A lightweight JavaScript representation of the actual DOM used to improve performance",
+      "A library to manipulate the DOM manually",
+      "A browser API for rendering HTML elements"
+    ],
+    "answer": "A lightweight JavaScript representation of the actual DOM used to improve performance"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What does the useMemo hook do?",
+    "options": [
+      "It memoizes functions to prevent re-creation on every render",
+      "It caches the result of a computation to avoid re-computation on every render",
+      "It stores previous props for comparison",
+      "It replaces useEffect for side effects"
+    ],
+    "answer": "It caches the result of a computation to avoid re-computation on every render"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "In React, what is the correct way to conditionally render a component?",
+    "options": [
+      "Using if statements outside JSX only",
+      "Using ternary operators or logical && inside JSX",
+      "Using for loops inside JSX",
+      "React does not support conditional rendering"
+    ],
+    "answer": "Using ternary operators or logical && inside JSX"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which hook would you use to optimize a function that is passed as a prop to prevent unnecessary re-renders?",
+    "options": [
+      "useMemo",
+      "useCallback",
+      "useReducer",
+      "useEffect"
+    ],
+    "answer": "useCallback"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is the primary goal of responsive web design?",
+    "options": [
+      "To create animations for web pages",
+      "To make websites look good on all devices and screen sizes",
+      "To improve website loading speed",
+      "To enhance SEO ranking"
+    ],
+    "answer": "To make websites look good on all devices and screen sizes"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which HTML tag is commonly used to control layout scaling on mobile devices?",
+    "options": [
+      "<viewport>",
+      "<meta name='viewport'>",
+      "<scale>",
+      "<device>"
+    ],
+    "answer": "<meta name='viewport'>"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which CSS unit is relative to the size of the viewport’s width?",
+    "options": [
+      "em",
+      "rem",
+      "vw",
+      "px"
+    ],
+    "answer": "vw"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the correct syntax for a media query targeting screens smaller than 768px?",
+    "options": [
+      "@media screen and (width < 768px)",
+      "@media only screen and (max-width: 768px)",
+      "@media (screen-width: 768px)",
+      "@media screen {max-width: 768px}"
+    ],
+    "answer": "@media only screen and (max-width: 768px)"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which CSS property helps elements automatically adjust their width to fill available space in a flex container?",
+    "options": [
+      "flex-grow",
+      "justify-content",
+      "align-items",
+      "display: grid"
+    ],
+    "answer": "flex-grow"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which approach allows developers to design mobile-first responsive layouts?",
+    "options": [
+      "Starting with desktop styles and scaling down",
+      "Starting with mobile styles and adding larger breakpoints",
+      "Using only fixed widths for all elements",
+      "Creating separate websites for mobile and desktop"
+    ],
+    "answer": "Starting with mobile styles and adding larger breakpoints"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which modern CSS feature allows the creation of flexible two-dimensional layouts that adapt to different screen sizes?",
+    "options": [
+      "Flexbox",
+      "Grid Layout",
+      "Media Queries",
+      "Box Model"
+    ],
+    "answer": "Grid Layout"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the main difference between 'em' and 'rem' units in CSS?",
+    "options": [
+      "'em' is relative to the root element, 'rem' is relative to the parent element",
+      "'em' is relative to the parent element, 'rem' is relative to the root element",
+      "They are both absolute units",
+      "They behave identically in all cases"
+    ],
+    "answer": "'em' is relative to the parent element, 'rem' is relative to the root element"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which image technique ensures different image sizes are loaded based on the device’s screen resolution?",
+    "options": [
+      "Using background-image property",
+      "Using the <picture> element with srcset attribute",
+      "Using a single high-resolution image for all screens",
+      "Using CSS filters"
+    ],
+    "answer": "Using the <picture> element with srcset attribute"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Responsive Design",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following best describes 'responsive typography'?",
+    "options": [
+      "Using only fixed pixel sizes for fonts",
+      "Fonts that adjust their size and spacing based on screen size",
+      "Using only web-safe fonts",
+      "Embedding custom fonts using @font-face"
+    ],
+    "answer": "Fonts that adjust their size and spacing based on screen size"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is 'state' in frontend development?",
+    "options": [
+      "A fixed configuration of the UI",
+      "A representation of the current data or condition of the application",
+      "A CSS style property",
+      "A React component method"
+    ],
+    "answer": "A representation of the current data or condition of the application"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "In React, which hook is used to manage local component state?",
+    "options": [
+      "useContext",
+      "useEffect",
+      "useState",
+      "useReducer"
+    ],
+    "answer": "useState"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What happens when you update the state in React using the set function (e.g., setCount)?",
+    "options": [
+      "The page reloads automatically",
+      "React re-renders the component with updated state",
+      "It updates the global variable only",
+      "Nothing happens"
+    ],
+    "answer": "React re-renders the component with updated state"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the main purpose of React’s Context API?",
+    "options": [
+      "To handle side effects",
+      "To share state globally without prop drilling",
+      "To replace React hooks",
+      "To perform asynchronous requests"
+    ],
+    "answer": "To share state globally without prop drilling"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which hook is commonly used with Context API to access global state in a component?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useContext",
+      "useRef"
+    ],
+    "answer": "useContext"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which of the following statements about Redux is true?",
+    "options": [
+      "Redux allows direct mutation of the state",
+      "Redux uses a single store to manage global state",
+      "Reducers in Redux are asynchronous functions",
+      "Redux automatically merges new state with old state"
+    ],
+    "answer": "Redux uses a single store to manage global state"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is a pure reducer function in Redux?",
+    "options": [
+      "A function that mutates the existing state directly",
+      "A function that performs side effects like API calls",
+      "A function that returns new state based only on the previous state and action",
+      "A function that renders JSX"
+    ],
+    "answer": "A function that returns new state based only on the previous state and action"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "In Redux, which method is used to send an action to the store?",
+    "options": [
+      "store.send()",
+      "store.update()",
+      "store.dispatch()",
+      "store.trigger()"
+    ],
+    "answer": "store.dispatch()"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What problem does using an immutable state solve?",
+    "options": [
+      "It prevents side effects and helps track state changes efficiently",
+      "It allows multiple threads to modify state",
+      "It enables direct DOM manipulation",
+      "It speeds up rendering by bypassing React’s virtual DOM"
+    ],
+    "answer": "It prevents side effects and helps track state changes efficiently"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "State Management",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which modern library provides lightweight state management using signals or stores?",
+    "options": [
+      "MobX",
+      "Redux Toolkit",
+      "Recoil",
+      "All of the above"
+    ],
+    "answer": "All of the above"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is the main goal of frontend performance optimization?",
+    "options": [
+      "To make the code look cleaner",
+      "To increase website loading speed and improve user experience",
+      "To add more animations to the page",
+      "To use more libraries in the project"
+    ],
+    "answer": "To increase website loading speed and improve user experience"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which of the following helps reduce the initial load time of a website?",
+    "options": [
+      "Loading all scripts synchronously",
+      "Using lazy loading for images and components",
+      "Adding more CSS files",
+      "Disabling browser caching"
+    ],
+    "answer": "Using lazy loading for images and components"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What does minification do to your code?",
+    "options": [
+      "Adds extra comments to your code",
+      "Compresses and removes unnecessary characters to reduce file size",
+      "Expands your code for readability",
+      "Improves server-side performance only"
+    ],
+    "answer": "Compresses and removes unnecessary characters to reduce file size"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the purpose of using a Content Delivery Network (CDN)?",
+    "options": [
+      "To host your website locally",
+      "To deliver static assets from servers closer to users for faster loading",
+      "To manage server-side routing",
+      "To compress JavaScript files automatically"
+    ],
+    "answer": "To deliver static assets from servers closer to users for faster loading"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What technique can prevent unnecessary re-renders in React components?",
+    "options": [
+      "Using inline functions in render",
+      "Using React.memo or useMemo hooks",
+      "Updating state directly",
+      "Using multiple Context providers"
+    ],
+    "answer": "Using React.memo or useMemo hooks"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which tool is commonly used to measure and analyze web performance metrics?",
+    "options": [
+      "React DevTools",
+      "Lighthouse",
+      "VS Code",
+      "Webpack"
+    ],
+    "answer": "Lighthouse"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following Web Vitals metric measures the time taken for the first visual response on the screen?",
+    "options": [
+      "First Input Delay (FID)",
+      "Largest Contentful Paint (LCP)",
+      "Cumulative Layout Shift (CLS)",
+      "Time to First Byte (TTFB)"
+    ],
+    "answer": "Largest Contentful Paint (LCP)"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What does code splitting help with in web applications?",
+    "options": [
+      "It combines multiple files into one large bundle",
+      "It splits the code into smaller chunks loaded on demand to improve performance",
+      "It adds redundant code for debugging",
+      "It automatically compresses images"
+    ],
+    "answer": "It splits the code into smaller chunks loaded on demand to improve performance"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the purpose of the useCallback hook in React performance optimization?",
+    "options": [
+      "To delay function execution",
+      "To memoize functions and prevent unnecessary re-creations",
+      "To handle asynchronous operations",
+      "To automatically update global state"
+    ],
+    "answer": "To memoize functions and prevent unnecessary re-creations"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Performance Optimization",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following can help improve page performance related to images?",
+    "options": [
+      "Using high-resolution images without compression",
+      "Using WebP format and responsive image loading",
+      "Embedding all images as base64 strings",
+      "Disabling image caching"
+    ],
+    "answer": "Using WebP format and responsive image loading"
+  }
+,
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is the main goal of software testing in frontend development?",
+    "options": [
+      "To add new features to the application",
+      "To ensure the application behaves as expected and is free of bugs",
+      "To improve the UI design",
+      "To reduce code size"
+    ],
+    "answer": "To ensure the application behaves as expected and is free of bugs"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which of the following is a popular testing framework for JavaScript?",
+    "options": [
+      "Webpack",
+      "Jest",
+      "Babel",
+      "Nodemon"
+    ],
+    "answer": "Jest"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What type of testing checks individual components or functions in isolation?",
+    "options": [
+      "Integration testing",
+      "Unit testing",
+      "System testing",
+      "End-to-end testing"
+    ],
+    "answer": "Unit testing"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What is the purpose of mocking in unit tests?",
+    "options": [
+      "To simulate dependencies or external data so the test focuses on the unit itself",
+      "To increase test execution time",
+      "To make the test fail intentionally",
+      "To run tests in production mode"
+    ],
+    "answer": "To simulate dependencies or external data so the test focuses on the unit itself"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which tool is commonly used for testing React components?",
+    "options": [
+      "React Testing Library",
+      "Redux DevTools",
+      "Axios",
+      "ESLint"
+    ],
+    "answer": "React Testing Library"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which of the following best describes snapshot testing?",
+    "options": [
+      "Testing the speed of network requests",
+      "Saving a component’s rendered output and comparing it with future renders to detect changes",
+      "Simulating real user interactions",
+      "Testing backend APIs"
+    ],
+    "answer": "Saving a component’s rendered output and comparing it with future renders to detect changes"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is integration testing primarily used for?",
+    "options": [
+      "Testing a single function or module",
+      "Verifying how different modules or components work together",
+      "Testing only UI design elements",
+      "Checking server configuration"
+    ],
+    "answer": "Verifying how different modules or components work together"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "In Jest, which method is used to group related test cases together?",
+    "options": [
+      "group()",
+      "describe()",
+      "suite()",
+      "bundle()"
+    ],
+    "answer": "describe()"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the main goal of Test-Driven Development (TDD)?",
+    "options": [
+      "To write tests after finishing the code",
+      "To write tests before writing actual code and build the code around those tests",
+      "To run only manual tests",
+      "To avoid using automated testing tools"
+    ],
+    "answer": "To write tests before writing actual code and build the code around those tests"
+  },
+  {
+    "domain": "Frontend Developer",
+    "skill": "Testing",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which of the following tools is best suited for end-to-end (E2E) testing of frontend applications?",
+    "options": [
+      "React Testing Library",
+      "Cypress",
+      "Prettier",
+      "ESLint"
+    ],
+    "answer": "Cypress"
+  }
+]
+
+
+
